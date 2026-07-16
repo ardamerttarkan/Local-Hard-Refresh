@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Local Hard Refresh",
+  "version": "1.0.0",
+  "description": "Automatically hard refreshes local development pages when their served resources change.",
+  "permissions": ["storage", "tabs", "activeTab", "scripting"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Local Hard Refresh ayarlarını aç"
+  }
+}
